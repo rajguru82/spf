@@ -255,3 +255,4 @@ CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
 - [Tailwind CSS](https://tailwindcss.com/)
 - [HuggingFace Transformers](https://huggingface.co/)
 - [spaCy](https://spacy.io/)
+"# spf" 
